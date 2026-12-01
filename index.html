@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TourCompanion - Платформа для путешествий</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">TourCompanion</div>
+        <nav>
+            <a href="#catalog">Каталог</a>
+            <a href="#bookings">Мои бронирования</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#contact">Контакты</a>
+            <a href="#login" class="btn-login">Личный кабинет</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Найди идеальное путешествие</h1>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Куда хотите поехать?">
+            <button onclick="searchTours()">Поиск туров</button>
+        </div>
+    </section>
+
+    <section id="catalog" class="container">
+        <h2>Популярные направления</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-img" style="background-color:#4A90E2;"></div>
+                <h3>Турция, Анталья</h3>
+                <p>Все включено • 7 ночей</p>
+                <span class="price">от 45 000 ₽</span>
+                <button class="btn-book">Забронировать</button>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-color:#50C878;"></div>
+                <h3>Таиланд, Пхукет</h3>
+                <p>Экскурсии + пляж • 10 ночей</p>
+                <span class="price">от 62 000 ₽</span>
+                <button class="btn-book">Забронировать</button>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-color:#FF6B6B;"></div>
+                <h3>ОАЭ, Дубай</h3>
+                <p>Шоппинг + отдых • 5 ночей</p>
+                <span class="price">от 58 000 ₽</span>
+                <button class="btn-book">Забронировать</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="bookings" class="container bg-light">
+        <h2>Мои бронирования</h2>
+        <p class="placeholder-text">У вас пока нет активных бронирований. Выберите тур из каталога выше.</p>
+    </section>
+
+    <section id="booking-form" class="container">
+        <h2>Форма бронирования / Покупка билетов</h2>
+        <form id="bookingForm">
+            <input type="text" placeholder="ФИО" required>
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Телефон" required>
+            <select>
+                <option>Выберите направление</option>
+                <option>Турция</option>
+                <option>Таиланд</option>
+                <option>ОАЭ</option>
+            </select>
+            <input type="date" required>
+            <button type="submit">Оформить заявку</button>
+        </form>
+    </section>
+
+    <section id="reviews" class="container bg-light">
+        <h2>Отзывы туристов</h2>
+        <div class="review">
+            <strong>Мария К.</strong>
+            <p>"Отличный сервис! Тур в Турцию прошел идеально, отель был даже лучше, чем на фото."</p>
+        </div>
+        <div class="review">
+            <strong>Алексей В.</strong>
+            <p>"Быстро оформили билеты, поддержка ответила за 5 минут. Рекомендую!"</p>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Обратная связь</h2>
+        <form id="contactForm">
+            <textarea placeholder="Ваше сообщение..." rows="4"></textarea>
+            <button type="submit">Отправить</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 TourCompanion. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
